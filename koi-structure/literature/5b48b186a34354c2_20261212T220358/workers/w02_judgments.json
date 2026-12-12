@@ -1,0 +1,19 @@
+{
+  "worker_id": "w02",
+  "judgments": [
+    {
+      "their_paper_title": "BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain",
+      "my_paper_title": "Text-to-SQL in the Wild: A Naturally-Occurring Dataset Based on Stack Exchange Data",
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "BookSQL retrieves similar training questions and includes their SQL answers in the GPT-4 prompt. The SEDE study fine-tunes T5 to generate SQL from a question title and varies model size and schema inclusion. The clearest secondary overlap is that BookSQL also fine-tunes the SEDE baseline on its accounting data."
+    },
+    {
+      "their_paper_title": "PromptMind Team at EHRSQL-2024: Improving Reliability of SQL Generation using Ensemble LLMs",
+      "my_paper_title": "Text-to-SQL in the Wild: A Naturally-Occurring Dataset Based on Stack Exchange Data",
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "PromptMind retrieves question–SQL examples for each input and accepts an ensemble answer only when the generated queries return matching results. The SEDE study varies T5 size and schema inclusion during supervised fine-tuning. The secondary overlaps are supervised fine-tuning, which PromptMind applies to GPT-3.5, and supplying schema information to the generator."
+    }
+  ]
+}

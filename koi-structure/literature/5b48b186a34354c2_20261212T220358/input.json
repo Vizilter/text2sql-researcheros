@@ -1,0 +1,31 @@
+{
+  "run_id": "5b48b186a34354c2_20261212T220358",
+  "query_hash": "5b48b186a34354c2",
+  "question": "Which methods improve text-to-SQL accuracy when all questions refer to the same database?",
+  "created_at": "2026-12-12T22:03:58Z",
+  "status": "staged",
+  "count": 3,
+  "papers": [
+    {
+      "title": "Text-to-SQL in the Wild: A Naturally-Occurring Dataset Based on Stack Exchange Data",
+      "url": "https://doi.org/10.18653/v1/2021.nlp4prog-1.9",
+      "authors": "Moshe Hazoom, Vibhor Malik, Ben Bogin",
+      "year": 2021,
+      "abstract": ""
+    },
+    {
+      "title": "PromptMind Team at EHRSQL-2024: Improving Reliability of SQL Generation using Ensemble LLMs",
+      "url": "https://doi.org/10.18653/v1/2024.clinicalnlp-1.34",
+      "authors": "Satya Gundabathula, Sriram Kolar",
+      "year": 2024,
+      "abstract": ""
+    },
+    {
+      "title": "BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain",
+      "url": "https://doi.org/10.18653/v1/2024.naacl-long.28",
+      "authors": "Rahul Kumar, Amar Raja Dibbu, Shrutendra Harsola, Vignesh Subrahmaniam, Ashutosh Modi",
+      "year": 2024,
+      "abstract": ""
+    }
+  ]
+}

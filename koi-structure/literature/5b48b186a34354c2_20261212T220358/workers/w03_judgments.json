@@ -1,0 +1,19 @@
+{
+  "worker_id": "w03",
+  "judgments": [
+    {
+      "their_paper_title": "BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain",
+      "my_paper_title": "PromptMind Team at EHRSQL-2024: Improving Reliability of SQL Generation using Ensemble LLMs",
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "BookSQL’s DFew and PromptMind both retrieve training questions by embedding similarity and include the corresponding question–SQL pairs in the generation prompt. DFew uses MiniLM to select ten examples. PromptMind combines AnglE and PubMedBERT rankings and adds a separate reliability check that accepts an answer only when the models’ SQL queries return matching results."
+    },
+    {
+      "their_paper_title": "Text-to-SQL in the Wild: A Naturally-Occurring Dataset Based on Stack Exchange Data",
+      "my_paper_title": "PromptMind Team at EHRSQL-2024: Improving Reliability of SQL Generation using Ensemble LLMs",
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "Both studies fine-tune a model to generate SQL and supply schema information in some configurations. This overlap is secondary. The SEDE study compares T5 model sizes and tests whether appending table and column names helps. PromptMind retrieves examples for each question and uses agreement among execution results to decide whether to answer."
+    }
+  ]
+}

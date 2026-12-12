@@ -1,0 +1,28 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "answers_question": true,
+      "score": 92,
+      "summary": "Обзор отвечает на вопрос и верно различает долю запросов, вернувших ожидаемый результат, точное совпадение SQL и метрики, учитывающие отказ от ответа. Числа подтверждаются источниками. Блокирующих пробелов нет.",
+      "gaps": [],
+      "comments": [
+        {
+          "severity": "minor",
+          "issue": "Первое предложение приписывает выигрыш выбору примеров по сходству сразу в двух исследованиях. В BookSQL одновременно менялись несколько частей процедуры. В MIMIC-IV подобранные примеры сравнивали с отсутствием примеров. Оба сравнения оставляют открытым вопрос, сколько даёт сам отбор по сходству. [BookSQL, §4–5](https://aclanthology.org/2024.naacl-long.28.pdf) · [PromptMind, таблица 4](https://aclanthology.org/2024.clinicalnlp-1.34.pdf)",
+          "fix": "Сформулировать вводный вывод на уровне проверенных сравнений: “On BookSQL and MIMIC-IV, prompts containing similar solved questions outperformed the baselines used in each study.”"
+        },
+        {
+          "severity": "minor",
+          "issue": "В абзаце о дообучении число 54,4% дано только для итоговой модели. Исходные 10,8% относятся к точному совпадению SQL, поэтому по ним нельзя определить, насколько выросла доля запросов, вернувших ожидаемый результат. [BookSQL, таблицы 1 и 5](https://aclanthology.org/2024.naacl-long.28.pdf)",
+          "fix": "Уточнить границу вывода одной фразой: “The study reports the before-and-after gain for exact match. For execution on BookSQL, it reports only the fine-tuned model’s 54.4%.”"
+        }
+      ],
+      "pass": true,
+      "addressed": [
+        "Qualified the opening comparison and identified the missing random-example control.",
+        "Specified that the pre/post gain is known only for exact match."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "papers": [
+    {
+      "url": "https://doi.org/10.18653/v1/2021.nlp4prog-1.9",
+      "title": "Text-to-SQL in the Wild: A Naturally-Occurring Dataset Based on Stack Exchange Data",
+      "authors": "Moshe Hazoom, Vibhor Malik, Ben Bogin",
+      "year": "2021"
+    },
+    {
+      "url": "https://doi.org/10.18653/v1/2024.clinicalnlp-1.34",
+      "title": "PromptMind Team at EHRSQL-2024: Improving Reliability of SQL Generation using Ensemble LLMs",
+      "authors": "Satya Gundabathula, Sriram Kolar",
+      "year": "2024"
+    },
+    {
+      "url": "https://doi.org/10.18653/v1/2024.naacl-long.28",
+      "title": "BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain",
+      "authors": "Rahul Kumar, Amar Raja Dibbu, Shrutendra Harsola, Vignesh Subrahmaniam, Ashutosh Modi",
+      "year": "2024"
+    }
+  ]
+}

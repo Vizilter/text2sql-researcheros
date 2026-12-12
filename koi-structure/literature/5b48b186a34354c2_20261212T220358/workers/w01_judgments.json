@@ -1,0 +1,19 @@
+{
+  "worker_id": "w01",
+  "judgments": [
+    {
+      "their_paper_title": "Text-to-SQL in the Wild: A Naturally-Occurring Dataset Based on Stack Exchange Data",
+      "my_paper_title": "BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain",
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "SEDE fine-tunes T5 to generate SQL and varies model size and the inclusion of schema text. BookSQL evaluates SEDE as a fine-tuned baseline, so the papers overlap directly on that secondary method. BookSQL’s DFew procedure selects training examples separately for each question and supplies them to GPT-4 during generation. The SEDE experiment has no example-retrieval step."
+    },
+    {
+      "their_paper_title": "PromptMind Team at EHRSQL-2024: Improving Reliability of SQL Generation using Ensemble LLMs",
+      "my_paper_title": "BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain",
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "Both systems use question embeddings to retrieve similar training questions and include their paired SQL queries in the prompt. BookSQL uses MiniLM to select ten examples. PromptMind combines rankings from AnglE and PubMedBERT. The match applies to example selection. PromptMind also executes queries from multiple models and accepts an answer only when their results agree, a separate mechanism absent from BookSQL’s DFew procedure."
+    }
+  ]
+}

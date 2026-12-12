@@ -1,0 +1,13 @@
+[
+  {
+    "run_id": "5b48b186a34354c2_20261212T220358",
+    "query_hash": "5b48b186a34354c2",
+    "question": "Which methods improve text-to-SQL accuracy when all questions refer to the same database?",
+    "created_at": "2026-12-12T22:03:58Z",
+    "count": 3,
+    "status": "staged",
+    "cluster_backend": "cursor_chat",
+    "path": "literature/5b48b186a34354c2_20261212T220358",
+    "report_markdown": "literature/5b48b186a34354c2_20261212T220358/report.md"
+  }
+]

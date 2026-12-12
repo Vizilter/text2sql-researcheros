@@ -1,0 +1,11 @@
+When many questions target one database, two studies find that a model benefits from seeing solved questions chosen for their similarity to the new one [1, 2]. On BookSQL’s seven-table accounting schema, GPT-4 given the schema and the ten nearest training examples returned the expected result for 67.2% of questions, compared with 7.6% for DIN-SQL with GPT-4. Both pipelines were evaluated on a random tenth of the test set, whose query templates were held out from training. The pipelines also differed in decomposition and correction, so the 59.6-point difference measures the whole prompting procedure [1]. On the MIMIC-IV demo database, adding retrieved examples to GPT-3.5 raised RS0 from 32.84 to 66.98. Adding a clinical retriever raised it to 69.13. RS0 gives credit both for a correct execution result and for recognizing an unanswerable question [2].
+
+Training on the database’s own examples also helped. On BookSQL, RESDSQL, which ranks relevant tables and columns before generating a SQL skeleton and filling it in, improved from 10.8% to 51.5% exact match after fine-tuning. Its execution accuracy after training was 54.4% on the full test set [1]. On Stack Exchange, scaling a fine-tuned T5 from Base to Large raised test component-match F1 from 49.4 to 50.6 with question-only input. Appending the full schema had mixed effects across models and metrics, and the study did not evaluate execution results [3]. When wrong answers carry a high cost, a further option is to execute candidates from several models and return an answer only when all results agree. On MIMIC-IV, three-model agreement raised the error-penalized RS10 score from 40.53 for GPT-4 alone to 74.89, while RS0 fell from 88.51 to 82.60. The choice depends on whether the objective rewards answering more questions correctly or avoiding costly wrong answers [2].
+
+### References
+
+[1] [BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain](https://aclanthology.org/2024.naacl-long.28/)
+
+[2] [PromptMind Team at EHRSQL-2024: Improving Reliability of SQL Generation using Ensemble LLMs](https://aclanthology.org/2024.clinicalnlp-1.34/)
+
+[3] [Text-to-SQL in the Wild: A Naturally-Occurring Dataset Based on Stack Exchange Data](https://aclanthology.org/2021.nlp4prog-1.9/)
